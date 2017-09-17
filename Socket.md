@@ -4,18 +4,18 @@
 
 而研究了一下，在 TCP / IP 架構下，sockets 可以分為兩種
 
-Datagram sockets(connectionless)
-Stream sockets(connection-oriented)
+* Datagram sockets(connectionless)
+* Stream sockets(connection-oriented)
 
 
-Datagram sockets(connectionless)
+### Datagram sockets(connectionless)
 Datagram sockets 是使用 UDP 封包來進行傳送，
 
 其主要的特色是速度快但不能保證資料的完整性以及次序有可能會有誤；
 
 所以大多是使用在廣播資訊或是傳送一些較不是那麼重要的內容。
 
-Stream sockets(connection-oriented)
+### Stream sockets(connection-oriented)
 而 Stream sockets 則是使用 TCP 封包來傳遞，
 
 其因為會先需要確認 Server 和 Client 兩者連接狀態後再傳遞，
